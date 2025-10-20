@@ -1,0 +1,27 @@
+.App {
+    text-align: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  textarea {
+    width: 80%;
+    margin: 10px 0;
+    padding: 10px;
+  }
+  
+  button {
+    margin: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  
+  .summary-box {
+    width: 80%;
+    margin: 20px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    white-space: pre-wrap;
+  }
+  
