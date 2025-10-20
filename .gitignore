@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Hugging Face / Transformers models
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Logs
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
